@@ -1,25 +1,69 @@
-<h1 align="center">Hi 👋, I'm Harish Maru</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=harishmaru1&label=Profile%20views&color=0e75b6&style=flat" alt="harishmaru1" /> </p>
-
-- 🔭 I’m currently working on **MERN STACK**
-
-- 👨‍💻 All of my projects are available at [My Portfolio](https://harish-maru.netlify.app/)
-
-- 📫 How to reach me **maruharish471@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/harish-maru-331017248" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="harish-maru-331017248" height="30" width="40" /></a>
-<a href="https://instagram.com/hri._.ish" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="hri._.ish" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/harishmaru1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="harishmaru1" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/harishmaru1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="harishmaru1" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://harish-maru.netlify.app/"><img width="100%" src="./assets/harish.svg" alt="Harish Maru · Full Stack Developer · Indore, India"></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://harish-maru.netlify.app/"><img src="./assets/portfolio.svg" height="36" alt="Portfolio"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/harish-maru-331017248/"><img src="./assets/linkedin.svg" height="36" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:maruharish471@gmail.com"><img src="./assets/email.svg" height="36" alt="Email Harish"></a>&nbsp;
+  <a href="https://github.com/Harishmaru1?tab=repositories"><img src="./assets/code.svg" height="36" alt="Browse code"></a>
+</p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=harishmaru1&show_icons=true&locale=en&layout=compact" alt="harishmaru1" /></p>
+I'm **Harish**, an **Associate Software Engineer at Alaukik Global**. I build booking systems and business dashboards, from the React screens people use to the APIs and databases behind them.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=harishmaru1&" alt="harishmaru1" /></p>
+## Selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://primedine.alaukikitechsolution.in/"><img width="100%" src="./assets/primedine.svg" alt="PrimeDine"></a>
+      <p>I helped build PrimeDine’s management tools, connecting React screens to business data.</p>
+      <p><code>React</code> <code>PHP</code> <code>MySQL</code></p>
+      <a href="https://primedine.alaukikitechsolution.in/"><strong>PrimeDine&nbsp;↗</strong></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://one-to-one.alaukikitechsolution.in/"><img width="100%" src="./assets/travel.svg" alt="Tours and Travels"></a>
+      <p>I built booking forms for a travel company and connected them to the backend.</p>
+      <p><code>React</code> <code>PHP</code> <code>MySQL</code></p>
+      <a href="https://one-to-one.alaukikitechsolution.in/"><strong>Travel site&nbsp;↗</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://alaukikitechsolution.in/"><img width="100%" src="./assets/alaukik.svg" alt="Alaukik ITech Solution"></a>
+      <p>I took the company site from initial design to launch, building the service pages and mobile layouts myself.</p>
+      <p><code>React</code> <code>PHP</code> <code>MySQL</code></p>
+      <a href="https://alaukikitechsolution.in/"><strong>Alaukik ITech&nbsp;↗</strong></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.dailymatch.in/"><img width="100%" src="./assets/dailymatch.svg" alt="DailyMatch.in"></a>
+      <p>I built reusable React components for a gaming tournament site as a freelance developer.</p>
+      <p><code>React</code> <code>Node.js</code> <code>MongoDB</code></p>
+      <a href="https://www.dailymatch.in/"><strong>DailyMatch&nbsp;↗</strong></a>
+    </td>
+  </tr>
+</table>
+
+## My toolkit
+
+| Layer | What I use |
+| :--- | :--- |
+| Frontend | JavaScript (ES6+), React, Tailwind CSS, HTML, CSS |
+| Backend | Node.js, Express, PHP, REST APIs, authentication and authorization |
+| Data | MySQL and MongoDB |
+| Workflow | Git, GitHub, Postman, VS Code |
+
+## After hours
+
+<img src="./assets/arcade.svg" width="100%" alt="A race car and a snake on a pixel-art highway at sunset">
+
+- **[Velocity X](https://github.com/Harishmaru1/car-racing)** — Drift around five circuits in this React and Three.js racer. [Play in your browser ↗](https://velocityx-car-racing.netlify.app/)
+- **[Snake](https://github.com/Harishmaru1/Snake-Game)** — I built keyboard and swipe controls so the same JavaScript game works on desktop and mobile.
+
+---
+
+<p align="center">
+  <a href="mailto:maruharish471@gmail.com"><strong>maruharish471@gmail.com</strong></a>
+  &nbsp; · &nbsp; <a href="https://leetcode.com/u/harishmaru1/">LeetCode</a>
+  &nbsp; · &nbsp; <a href="https://www.hackerrank.com/harishmaru1">HackerRank</a>
+</p>
